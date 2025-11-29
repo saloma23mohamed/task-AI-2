@@ -1,0 +1,5 @@
+An operating system manages hardware resources and provides services to applications. A process is a program in execution with its own memory space and resources. Threads are lightweight execution units within a process that share the same address space but maintain separate stacks and registers.
+
+Context switching enables the CPU to move between processes or threads by saving and restoring execution state. Scheduling algorithms like FCFS, SJF, and Round Robin determine which task runs next. Round Robin uses time slices to ensure fairness among processes.
+
+Synchronization primitives such as mutexes, semaphores, and condition variables prevent race conditions when threads access shared memory. Deadlocks occur when tasks wait on resources held by each other. Memory management involves virtual memory, paging, and page replacement algorithms such as FIFO, LRU, and Clock. Understanding these concepts is essential for studying operating systems.

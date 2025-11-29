@@ -1,0 +1,12 @@
+[
+  { "id": 1, "question": "What are common types of malware in cybersecurity?" },
+  { "id": 2, "question": "How do you cook lemon garlic roasted chicken?" },
+  { "id": 3, "question": "What is the DRY principle in programming?" },
+  { "id": 4, "question": "Explain Round Robin scheduling." },
+  { "id": 5, "question": "What is the difference between a process and a thread?" },
+  { "id": 6, "question": "How does paging work in operating systems?" },
+  { "id": 7, "question": "How do firewalls help protect networks?" },
+  { "id": 8, "question": "What is orthogonality in software design?" },
+  { "id": 9, "question": "Give a quick recipe for chickpea coconut curry." },
+  { "id": 10, "question": "What are common page replacement algorithms?" }
+]

@@ -1,0 +1,5 @@
+Cybersecurity involves protecting systems from digital threats including malware, phishing, and denial-of-service attacks. Malware includes viruses, worms, ransomware, and trojans, each capable of disrupting operations or stealing data. Phishing uses social engineering to trick users into giving away sensitive information.
+
+Defense strategies begin with identifying assets and vulnerabilities. Patching systems regularly prevents exploitation of known weaknesses. Firewalls, network segmentation, and intrusion detection systems reduce attack surfaces. Authentication methods like multi-factor authentication add an extra layer of protection.
+
+Endpoint protection, backup strategies, and encryption help maintain confidentiality and integrity. User training is essential to reduce the risk of human error. Incident response planning and secure development practices such as code review and threat modeling further strengthen defenses.
